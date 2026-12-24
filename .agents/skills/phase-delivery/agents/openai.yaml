@@ -1,0 +1,7 @@
+interface:
+  display_name: "Phase Delivery"
+  short_description: "Coordinate discovery, specs, tasks, code and verification"
+  brand_color: "#14746F"
+  default_prompt: "Use $phase-delivery to find the current stage, coordinate the right skills, reuse existing documentation and take the next authorized step."
+policy:
+  allow_implicit_invocation: false
