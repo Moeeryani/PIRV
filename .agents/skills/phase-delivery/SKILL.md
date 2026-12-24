@@ -2,7 +2,7 @@
 name: phase-delivery
 description: "Coordinate software delivery from a new idea or an approved package through verification. Use for product interviews, glossary creation, feature specifications, dependency-ordered tasks, scoped implementation, review, verification or resuming work. Discover compatible specialists, reuse the project's records, ask only material questions and recommend the next action. Accept plain language."
 metadata:
-  version: "3.1.1"
+  version: "3.1.2"
 ---
 
 # Phase Delivery
@@ -68,6 +68,8 @@ Never treat a question count as proof of coverage. If an owner choice blocks one
 **Refine.** Edit only authorized documents. Preserve approved wording, IDs, batch structure, scope and history. Link explicit overrides to their source. Check the resulting diff for unintended changes. Do not impose a new tracking format on an existing package.
 
 **Implement or fix.** Establish observable success first. For defects, show the failure on the base or state why reproduction is unavailable. Verify existing behavior before editing. Make the smallest compatible change where the behavior is controlled. Turn confirmed defects into focused regression tests where feasible. Test the intended case and affected callers. Preserve old data. Justify new services, abstractions and migrations through an unmet requirement. Keep unrelated cleanup separate.
+
+**Sweep for the same cause.** After reproducing a defect, state its cause in one sentence. Search every other path that reads, writes, approves or deletes the same data for that cause. Reproduce each match before fixing it. Fix matches within the assigned scope and report the rest. Confirm that each new regression test fails on the unfixed code.
 
 **Review.** Derive expectations from primary sources before reading author conclusions. Inspect the actual diff and reachable callers. Challenge the highest-impact success claim. Report significant findings first, with source, reproduction, expected and observed outcomes and impact. Distinguish regressions from pre-existing issues. Say when no defects were found and what remains untested. Label a self-check accurately. A fresh independent review requires a different reviewer.
 
